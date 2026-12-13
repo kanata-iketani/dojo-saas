@@ -1,0 +1,24 @@
+# 認証情報（Stripe / PayPay のテストキー、AI API キーなど）は絶対にコミットしない
+.env
+.env.*
+!.env.example
+*.pem
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+crash.log
+
+# Go / Node
+/bin/
+node_modules/
+dist/
+coverage/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
